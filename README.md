@@ -4,7 +4,7 @@
 
 - 종목: NQ1! · MNQ1! (나스닥100 선물) · NT8 LIVE (NinjaTrader 8 CME 실시간) · XYZ100 (Hyperliquid 나스닥100, 24시간)
 - 화면 1 · 2 · 3 · 4 분할 — 칸마다 시간대·종목 따로
-- 기본 지표: FabioZeusMR · S/B 고저 박스 (적응형 효율비) · CVD (누적 체결 델타)
+- 기본 지표: FabioZeusMR · S/B 고저 박스 (적응형 효율비) · RSI · 교차선 (RSI × WMA 교차 점)
 - 그리기 도구: 추세선 · 레이 · 수평선 · 박스 · 피보나치 · 갠 팬 · 붓 · 측정 · 지우개 · 자석 · 되돌리기
 - 한국어 / English
 
